@@ -1,7 +1,7 @@
 {
   "name": "IIC-OSIC-TOOLS",
   "image": "hpretl/iic-osic-tools:latest",
-  "overrideCommand": false,
+  "overrideCommand": true,
   "forwardPorts": [80],
   "portsAttributes": {
     "80": {
