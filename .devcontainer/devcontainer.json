@@ -1,0 +1,12 @@
+{
+  "name": "IIC-OSIC-TOOLS",
+  "image": "hpretl/iic-osic-tools:latest",
+  "overrideCommand": false,
+  "forwardPorts": [80],
+  "portsAttributes": {
+    "80": {
+      "label": "noVNC Desktop",
+      "onAutoForward": "notify"
+    }
+  }
+}
