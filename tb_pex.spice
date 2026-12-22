@@ -1,0 +1,35 @@
+* Comparacion Pre-layout (Esquematico) vs Post-layout (PEX)
+.lib /foss/pdks/sky130A/libs.tech/ngspice/sky130.lib.spice tt
+
+.include inversor_sch_sim.spice
+.include inversor_pex.spice
+
+Vdd vdd 0 1.8
+Vin vin 0 PULSE(0 1.8 1n 50p 50p 2n 4n)
+
+* Esquematico (.subckt inversor_sch vdd gnd vin vout)
+Xsch vdd 0 vin vout_sch inversor_sch
+
+* Layout PEX (.subckt inversor vin vout vdd gnd)
+Xpex vin vout_pex vdd 0 inversor
+
+.tran 1p 6n
+
+.control
+  run
+  * Tiempos de propagacion bajada (t_pHL) y subida (t_pLH) al 50% (0.9V)
+  meas tran tphl_sch TRIG v(vin) VAL=0.9 RISE=1 TARG v(vout_sch) VAL=0.9 FALL=1
+  meas tran tplh_sch TRIG v(vin) VAL=0.9 FALL=1 TARG v(vout_sch) VAL=0.9 RISE=1
+  let tpd_sch = (tphl_sch + tplh_sch) / 2
+
+  meas tran tphl_pex TRIG v(vin) VAL=0.9 RISE=1 TARG v(vout_pex) VAL=0.9 FALL=1
+  meas tran tplh_pex TRIG v(vin) VAL=0.9 FALL=1 TARG v(vout_pex) VAL=0.9 RISE=1
+  let tpd_pex = (tphl_pex + tplh_pex) / 2
+
+  let diff_pct = ((tpd_pex - tpd_sch) / tpd_sch) * 100
+  print tpd_sch tpd_pex diff_pct
+  set wr_singlescale
+  wrdata pex_waves.txt v(vin) v(vout_sch) v(vout_pex)
+  quit
+.endc
+.end

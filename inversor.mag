@@ -1,0 +1,40 @@
+magic
+tech sky130A
+magscale 1 2
+timestamp 1797968591
+<< locali >>
+rect 780 384 884 438
+rect 790 -470 886 -434
+<< metal1 >>
+rect 898 610 964 664
+rect 860 540 908 572
+rect 984 240 1026 272
+rect 984 200 1044 240
+rect 984 176 1050 200
+rect 956 170 1050 176
+rect 1012 144 1050 170
+rect 1012 142 1048 144
+rect 916 -346 950 124
+rect 870 -408 916 -390
+rect 1016 -392 1044 142
+rect 1004 -414 1044 -392
+rect 986 -454 1046 -414
+rect 904 -672 970 -620
+use sky130_fd_pr__nfet_01v8_34VMYE  sky130_fd_pr__nfet_01v8_34VMYE_0
+timestamp 1797968591
+transform 1 0 937 0 1 -492
+box -211 -310 211 310
+use sky130_fd_pr__pfet_01v8_VJT448  sky130_fd_pr__pfet_01v8_VJT448_0
+timestamp 1797968591
+transform 1 0 931 0 1 371
+box -211 -419 211 419
+<< labels >>
+rlabel metal1 916 -282 946 -266 0 vin
+port 3 nsew
+rlabel metal1 1018 -410 1034 -396 0 vout
+port 4 nsew
+rlabel metal1 860 542 908 570 0 vdd
+port 5 nsew
+rlabel metal1 870 -406 916 -390 0 gnd
+port 6 nsew
+<< end >>
