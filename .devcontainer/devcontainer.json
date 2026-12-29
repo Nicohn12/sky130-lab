@@ -2,10 +2,14 @@
   "name": "IIC-OSIC-TOOLS",
   "image": "hpretl/iic-osic-tools:latest",
   "overrideCommand": true,
-  "forwardPorts": [80],
+  "forwardPorts": [80, 6080],
   "portsAttributes": {
     "80": {
       "label": "noVNC Desktop",
+      "onAutoForward": "notify"
+    },
+    "6080": {
+      "label": "noVNC Desktop (start_gui.sh)",
       "onAutoForward": "notify"
     }
   }

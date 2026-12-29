@@ -5,4 +5,11 @@
 *.out
 *.log
 *.vcd
+*.bak
+*~
+untitled*
 .magic_lock*
+pex_waves.txt
+prelayout.txt
+_tb_pvt.spice
+__pycache__/

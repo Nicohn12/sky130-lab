@@ -40,3 +40,10 @@ Se comparó el retardo de propagación promedio $t_p = \frac{t_{pHL} + t_{pLH}}{
 * **Asimetría `FS` vs. `SF`:** `FS` (47.80 ps) resulta más rápido que `SF` (51.22 ps) porque la red de pull-down tiene los dos NMOS en serie, haciendo que la velocidad del NMOS domine el retardo promedio.
 
 ![PVT Sweep NAND2](pvt_nand2.png)
+
+## Reproducción
+
+```bash
+cd nand2
+python3 run_pvt.py
+```

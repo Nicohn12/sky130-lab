@@ -71,7 +71,7 @@ rect -150 -12 -86 40
 rect 58 -10 122 42
 rect -150 -522 -86 -470
 rect 58 -518 122 -466
-use sky130_fd_pr__nfet_01v8_UMPRTY  sky130_fd_pr__nfet_01v8_UMPRTY_0 ..
+use sky130_fd_pr__nfet_01v8_UMPRTY  sky130_fd_pr__nfet_01v8_UMPRTY_0
 timestamp 1798495083
 transform 1 0 -119 0 1 -242
 box -73 -288 73 288
@@ -79,7 +79,7 @@ use sky130_fd_pr__nfet_01v8_UMPRTY  sky130_fd_pr__nfet_01v8_UMPRTY_1
 timestamp 1798495083
 transform 1 0 89 0 1 -238
 box -73 -288 73 288
-use sky130_fd_pr__pfet_01v8_YR6QPW  sky130_fd_pr__pfet_01v8_YR6QPW_0 ..
+use sky130_fd_pr__pfet_01v8_YR6QPW  sky130_fd_pr__pfet_01v8_YR6QPW_0
 timestamp 1798494864
 transform 1 0 -115 0 1 470
 box -109 -300 109 300

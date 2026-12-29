@@ -1,3 +1,4 @@
+import os
 import re
 import subprocess
 import matplotlib.pyplot as plt
@@ -98,3 +99,6 @@ plt.legend()
 plt.tight_layout()
 plt.savefig("pvt_nand2.png", dpi=150)
 print("\nGráfico guardado en pvt_nand2.png")
+
+if os.path.exists("_tb_pvt.spice"):
+    os.remove("_tb_pvt.spice")
