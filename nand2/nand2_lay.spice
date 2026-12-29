@@ -1,0 +1,17 @@
+* NGSPICE file created from nand2.ext - technology: sky130A
+
+.subckt sky130_fd_pr__pfet_01v8_YR6QPW D S G w_n109_n300#
+X0 S G D w_n109_n300# sky130_fd_pr__pfet_01v8 ad=0.58 pd=4.58 as=0.58 ps=4.58 w=2 l=0.15
+.ends
+
+.subckt sky130_fd_pr__nfet_01v8_UMPRTY D S G VSUBS
+X0 S G D VSUBS sky130_fd_pr__nfet_01v8 ad=0.58 pd=4.58 as=0.58 ps=4.58 w=2 l=0.15
+.ends
+
+.subckt nand2 VDD GND Y B A
+Xsky130_fd_pr__pfet_01v8_YR6QPW_0 VDD Y B VDD sky130_fd_pr__pfet_01v8_YR6QPW
+Xsky130_fd_pr__pfet_01v8_YR6QPW_1 Y VDD A VDD sky130_fd_pr__pfet_01v8_YR6QPW
+Xsky130_fd_pr__nfet_01v8_UMPRTY_0 GND sky130_fd_pr__nfet_01v8_UMPRTY_1/D B GND sky130_fd_pr__nfet_01v8_UMPRTY
+Xsky130_fd_pr__nfet_01v8_UMPRTY_1 sky130_fd_pr__nfet_01v8_UMPRTY_1/D Y A GND sky130_fd_pr__nfet_01v8_UMPRTY
+.ends
+

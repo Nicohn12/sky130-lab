@@ -1,3 +1,8 @@
 *.ext
-pex_waves.txt
-*.bak
+*.nodes
+*.sim
+*.raw
+*.out
+*.log
+*.vcd
+.magic_lock*

@@ -1,0 +1,101 @@
+magic
+tech sky130A
+magscale 1 2
+timestamp 1798508778
+<< nwell >>
+rect -224 1040 212 1060
+rect -226 772 214 1040
+rect -226 766 198 772
+rect -74 756 50 766
+<< psubdiff >>
+rect -60 -600 32 -536
+rect -68 -830 -60 -828
+rect 30 -830 34 -828
+rect -68 -900 34 -830
+<< nsubdiff >>
+rect -52 976 18 1018
+rect -52 776 16 802
+<< psubdiffcont >>
+rect -60 -830 30 -600
+<< nsubdiffcont >>
+rect -52 802 16 976
+<< poly >>
+rect -130 120 -100 198
+rect -134 98 -100 120
+rect 74 120 104 200
+rect -134 20 -102 98
+rect 74 20 106 120
+rect 76 16 102 20
+<< locali >>
+rect -72 976 36 986
+rect -72 902 -52 976
+rect -246 896 -52 902
+rect -260 890 -52 896
+rect -264 864 -52 890
+rect -264 636 -228 864
+rect -72 802 -52 864
+rect 16 896 36 976
+rect 222 896 258 900
+rect 16 858 258 896
+rect 16 802 36 858
+rect -72 790 36 802
+rect -270 596 -148 636
+rect -88 272 60 670
+rect 222 650 258 858
+rect 146 638 258 650
+rect 136 616 258 638
+rect 146 614 252 616
+rect -88 266 62 272
+rect -30 136 6 266
+rect -30 102 246 136
+rect 168 68 246 102
+rect 202 -50 244 68
+rect 138 -68 244 -50
+rect 136 -94 244 -68
+rect -74 -172 40 -138
+rect -282 -320 -164 -286
+rect -274 -578 -240 -320
+rect -274 -588 -60 -578
+rect -274 -596 76 -588
+rect -272 -600 76 -596
+rect -272 -620 -60 -600
+rect -92 -830 -60 -620
+rect 30 -830 76 -600
+rect -92 -858 76 -830
+<< metal1 >>
+rect -146 706 -82 758
+rect 60 708 124 760
+rect -146 180 -82 232
+rect 58 180 122 232
+rect -150 -12 -86 40
+rect 58 -10 122 42
+rect -150 -522 -86 -470
+rect 58 -518 122 -466
+use sky130_fd_pr__nfet_01v8_UMPRTY  sky130_fd_pr__nfet_01v8_UMPRTY_0 ..
+timestamp 1798495083
+transform 1 0 -119 0 1 -242
+box -73 -288 73 288
+use sky130_fd_pr__nfet_01v8_UMPRTY  sky130_fd_pr__nfet_01v8_UMPRTY_1
+timestamp 1798495083
+transform 1 0 89 0 1 -238
+box -73 -288 73 288
+use sky130_fd_pr__pfet_01v8_YR6QPW  sky130_fd_pr__pfet_01v8_YR6QPW_0 ..
+timestamp 1798494864
+transform 1 0 -115 0 1 470
+box -109 -300 109 300
+use sky130_fd_pr__pfet_01v8_YR6QPW  sky130_fd_pr__pfet_01v8_YR6QPW_1
+timestamp 1798494864
+transform 1 0 89 0 1 470
+box -109 -300 109 300
+<< labels >>
+rlabel locali 88 870 134 892 0 VDD
+port 1 nsew
+rlabel locali -194 -612 -162 -586 0 GND
+port 2 nsew
+rlabel locali 198 -80 230 -54 0 Y
+port 3 nsew
+rlabel poly -132 70 -106 118 0 B
+port 6 nsew
+rlabel poly 74 52 106 134 0 A
+port 7 nsew
+<< end >>
